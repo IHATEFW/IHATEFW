@@ -1,18 +1,12 @@
 <!-- ╔══════════════════════════════════════════════════════╗ -->
-<!--            IHATEFW · TERMINAL DE RECONOCIMIENTO         -->
+<!--               IHATEFW · TERMINAL PERSONAL              -->
 <!-- ╚══════════════════════════════════════════════════════╝ -->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9c?style=for-the-badge&labelColor=06080c"/>
-  <img src="https://img.shields.io/badge/OFFENSIVE-SECURITY-ff3b5c?style=for-the-badge&labelColor=06080c"/>
-  <img src="https://img.shields.io/badge/CTF-HTB%20%7C%20THM%20%7C%20DockerLabs-2de2e6?style=for-the-badge&labelColor=06080c"/>
-</p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (min-width: 651px)" srcset="./assets/terminal/ihatefw-terminal-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/ihatefw-terminal-mobile-static.svg">
   <source media="(min-width: 651px)" srcset="./assets/terminal/ihatefw-terminal.svg">
-  <img src="./assets/terminal/ihatefw-terminal-mobile.svg" width="100%" alt="IHATEFW · Bruno Marín Espinoza — Ingeniero en Ciberseguridad. Seguridad ofensiva, Linux, blue team Fortinet, CTF en HackTheBox, TryHackMe y DockerLabs, writeups para principiantes e ISO 27001.">
+  <img src="./assets/terminal/ihatefw-terminal-mobile.svg" width="100%" alt="Hola, soy Bruno (IHATEFW): Ingeniero en Ciberseguridad. Practico en HackTheBox, TryHackMe y DockerLabs, escribo writeups para principiantes y tengo certificaciones Fortinet e ISO 27001.">
 </picture>
 
 <p align="center"> <a href="https://www.linkedin.com/in/ihatefw"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://github.com/IHATEFW"> <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/> </a> </p>

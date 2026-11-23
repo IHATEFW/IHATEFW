@@ -1,108 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600" role="img" aria-labelledby="t d" font-family="ui-monospace,'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace">
-<title id="t">IHATEFW · Bruno Marín Espinoza</title>
-<desc id="d">Terminal: Ingeniero en Ciberseguridad. Seguridad ofensiva, Linux, blue team Fortinet, CTF en HackTheBox, TryHackMe y DockerLabs, writeups para principiantes e ISO 27001. 7 años rompiendo máquinas para aprender a defenderlas.</desc>
-<defs><style>
-.blink{animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.sweep{transform-origin:var(--cx) var(--cy);animation:spin 4s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.blip{animation:blip 4s ease-out infinite;opacity:0}
-@keyframes blip{0%{opacity:0}6%{opacity:1}60%{opacity:.15}100%{opacity:0}}
-.scan{animation:scan 6s linear infinite}
-@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(600px)}}
-.g1{animation:g1 5s steps(1) infinite}
-.g2{animation:g2 5s steps(1) infinite}
-@keyframes g1{0%,92%,100%{transform:none;opacity:0}93%{transform:translate(-3px,1px);opacity:.8}95%{transform:translate(2px,-1px);opacity:.8}97%{opacity:0}}
-@keyframes g2{0%,92%,100%{transform:none;opacity:0}94%{transform:translate(3px,-1px);opacity:.8}96%{transform:translate(-2px,1px);opacity:.8}98%{opacity:0}}
-.pulse{animation:pulse 2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35}}
-</style>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#00ff9c" stroke-opacity=".05"/></pattern>
-<linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset="1" stop-color="#00ff9c" stop-opacity=".07"/></linearGradient>
-<linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset="1" stop-color="#00ff9c" stop-opacity=".55"/></linearGradient>
-<clipPath id="c0"><rect x="211.0" y="187" height="21" width="0"><animate attributeName="width" from="0" to="160.5" begin="1.10s" dur="0.90s" fill="freeze"/></rect></clipPath>
-<clipPath id="c1"><rect x="31.0" y="208" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="2.25s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c2"><rect x="31.0" y="229" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="2.50s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c3"><rect x="31.0" y="250" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="2.75s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c4"><rect x="31.0" y="271" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.00s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c5"><rect x="31.0" y="292" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.25s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c6"><rect x="31.0" y="313" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.50s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c7"><rect x="31.0" y="334" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.75s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c9"><rect x="211.0" y="376" height="21" width="0"><animate attributeName="width" from="0" to="113.6" begin="4.65s" dur="0.63s" fill="freeze"/></rect></clipPath>
-<clipPath id="c10"><rect x="31.0" y="397" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="5.53s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c11"><rect x="31.0" y="418" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="5.78s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c12"><rect x="31.0" y="439" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="6.03s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c13"><rect x="31.0" y="460" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="6.28s" dur="0.18s" fill="freeze"/></rect></clipPath>
-<clipPath id="c15"><rect x="211.0" y="502" height="21" width="0"><animate attributeName="width" from="0" to="66.6" begin="7.18s" dur="0.40s" fill="freeze"/></rect></clipPath>
-<clipPath id="c16"><rect x="31.0" y="523" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="7.83s" dur="0.18s" fill="freeze"/></rect></clipPath>
-</defs>
-<rect width="480" height="600" rx="14" fill="#06080c"/>
-<rect width="480" height="600" rx="14" fill="url(#grid)"/>
-<text x="16" y="24" font-size="10" fill="#6b8794" letter-spacing="2">// ACCESO CONCEDIDO</text>
-<text class="g1" x="16" y="64" font-size="38" font-weight="800" fill="#ff3b5c">IHATEFW</text>
-<text class="g2" x="16" y="64" font-size="38" font-weight="800" fill="#2de2e6">IHATEFW</text>
-<text x="16" y="64" font-size="38" font-weight="800" fill="#00ff9c" letter-spacing="1">IHATEFW<tspan fill="#ff3b5c">_</tspan></text>
-<text x="16" y="88" font-size="13" fill="#d7e6ee">Bruno Marín Espinoza</text>
-<text x="16" y="108" font-size="12" fill="#6b8794">Ingeniero en Ciberseguridad · Red Team</text>
-<rect x="16" y="138" width="448" height="446" rx="10" fill="#0b1017" stroke="#1d2b36"/>
-<path d="M16 174V148a10 10 0 0 1 10-10H454a10 10 0 0 1 10 10V174Z" fill="#0f1620"/>
-<line x1="16" y1="174" x2="464" y2="174" stroke="#1d2b36"/>
-<circle cx="34" cy="156" r="5" fill="#ff3b5c" fill-opacity=".85"/>
-<circle cx="50" cy="156" r="5" fill="#ffb547" fill-opacity=".85"/>
-<circle cx="66" cy="156" r="5" fill="#00ff9c" fill-opacity=".85"/>
-<text x="240.0" y="160" font-size="11" fill="#6b8794" text-anchor="middle">ihatefw@parrot: ~ — zsh</text>
-<g clip-path="url(#c0)">
-<text x="32" y="200" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
-<text x="212.0" y="200" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">nmap -sV bruno.marin</tspan></text>
-</g>
-<g clip-path="url(#c1)">
-<text x="32.0" y="221" font-size="13" xml:space="preserve"><tspan fill="#2de2e6">PORT      STATE SERVICE</tspan></text>
-</g>
-<g clip-path="url(#c2)">
-<text x="32.0" y="242" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">21/tcp    </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">ofensiva</tspan></text>
-</g>
-<g clip-path="url(#c3)">
-<text x="32.0" y="263" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">22/tcp    </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">linux</tspan></text>
-</g>
-<g clip-path="url(#c4)">
-<text x="32.0" y="284" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">443/tcp   </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">blue-team</tspan></text>
-</g>
-<g clip-path="url(#c5)">
-<text x="32.0" y="305" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">1337/tcp  </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">ctf (HTB·THM·DL)</tspan></text>
-</g>
-<g clip-path="url(#c6)">
-<text x="32.0" y="326" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">8080/tcp  </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">writeups</tspan></text>
-</g>
-<g clip-path="url(#c7)">
-<text x="32.0" y="347" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">27001/tcp </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">iso-27001</tspan></text>
-</g>
-<g clip-path="url(#c9)">
-<text x="32" y="389" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
-<text x="212.0" y="389" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">cat mision.txt</tspan></text>
-</g>
-<g clip-path="url(#c10)">
-<text x="32.0" y="410" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">&gt; 7 años rompiendo máquinas</tspan></text>
-</g>
-<g clip-path="url(#c11)">
-<text x="32.0" y="431" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">  para aprender a defenderlas.</tspan></text>
-</g>
-<g clip-path="url(#c12)">
-<text x="32.0" y="452" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">&gt; Writeups para tus primeros</tspan></text>
-</g>
-<g clip-path="url(#c13)">
-<text x="32.0" y="473" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">  hackeos, paso a paso.</tspan></text>
-</g>
-<g clip-path="url(#c15)">
-<text x="32" y="515" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
-<text x="212.0" y="515" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">./status</tspan></text>
-</g>
-<g clip-path="url(#c16)">
-<text x="32.0" y="536" font-size="13" xml:space="preserve"><tspan fill="#00ff9c">[+] </tspan><tspan fill="#d7e6ee">17 credenciales · online</tspan></text>
-</g>
-<g opacity="0"><set attributeName="opacity" to="1" begin="8.38s" fill="freeze"/>
-<text x="32" y="557" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
-<rect class="blink" x="212.0" y="546" width="7.8" height="15" fill="#00ff9c"/>
-</g>
-<rect class="scan" x="0" y="0" width="480" height="40" fill="url(#scanG)"/>
-<rect x=".5" y=".5" width="479" height="599" rx="14" fill="none" stroke="#00ff9c" stroke-opacity=".25"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="780" viewBox="0 0 420 780" role="img" aria-labelledby="title description"><title id="title">Terminal personal de IHATEFW</title><desc id="description">Hola, soy Bruno, Ingeniero en Ciberseguridad conocido como IHATEFW. ¿Quién eres? Bruno Marín Espinoza, Ingeniero en Ciberseguridad. Llevo unos 7 años metido en el hacking ético y la seguridad ofensiva. ¿Dónde practicas? HackTheBox, TryHackMe y DockerLabs. Cada máquina resuelta termina convertida en apuntes. ¿Por qué escribes writeups? Porque a mí también me costó empezar. Explico paso a paso las máquinas más sencillas para que logres tus primeros hackeos. ¿Y el lado defensivo? Fortinet NSE 1-3, FCF y FCA, además de auditoría e ISO 27001. Atacar ayuda a entender cómo defender. ¿Qué estás construyendo? Laboratorios en Docker para enseñar a detectar y parchear vulnerabilidades, siempre en entornos aislados. ¿Cómo te contacto? Escríbeme por LinkedIn (/in/ihatefw). Si estás empezando en ciberseguridad, encantado de ayudarte.</desc><rect width="100%" height="100%" rx="14" fill="#140a24"/><text x="24" y="55" fill="#ff6ad5" font-family="monospace" font-size="22">Hola, soy Bruno (IHATEFW)</text><foreignObject x="0" y="0" width="420" height="780"><div xmlns="http://www.w3.org/1999/xhtml" style="height:100%;margin:0"><style><![CDATA[
+#ihf{--bg:#140a24;--panel:#1c1033;--panel2:#170c2b;--stroke:#3d2763;--muted:#b39ad1;--text:#f3e9ff;--accent:#ff6ad5;--bright:#ffd6f4;position:relative;isolation:isolate;overflow:hidden;height:100%;border-radius:14px;
+background:var(--bg);color:var(--text);font:15px/1.65 ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
+#ihf *{box-sizing:border-box}
+#ihf .wrap{position:relative;z-index:1;padding:26px 18px 24px}
+#ihf .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px;font-size:12px;color:var(--muted)}
+#ihf .brand{color:var(--accent);font-weight:700;letter-spacing:.06em}
+#ihf .brand span{color:var(--muted);font-weight:400}
+#ihf .nav-right{display:flex;gap:12px;align-items:center}
+#ihf .scene-box{display:grid;border:1px solid var(--stroke);border-radius:999px;padding:3px 11px;background:var(--panel2)}
+#ihf .scene-name{grid-area:1/1;color:var(--accent);opacity:0}
+#ihf .live{display:flex;align-items:center;gap:6px}
+#ihf .live i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+#ihf .eyebrow{color:var(--accent);font-size:12px;letter-spacing:.14em;margin-bottom:12px}
+#ihf h1{font-size:34px;letter-spacing:-.05em;line-height:1.1;margin:0 0 16px;font-weight:700}
+#ihf h1 .name{background:linear-gradient(90deg,var(--accent),var(--bright));-webkit-background-clip:text;background-clip:text;color:transparent}
+#ihf .cursor{color:var(--accent)}
+#ihf .lead{font:15px/1.75 system-ui,-apple-system,'Segoe UI',Ubuntu,sans-serif;max-width:720px;margin:0 0 24px}
+#ihf .terminal{border:1px solid var(--stroke);background:var(--panel);border-radius:14px;overflow:hidden;box-shadow:0 24px 70px #0007,0 0 0 1px #ffffff05 inset}
+#ihf .termbar{display:flex;align-items:center;gap:12px;background:var(--panel2);border-bottom:1px solid var(--stroke);padding:11px 16px;font-size:12px;color:var(--muted)}
+#ihf .dots{display:flex;gap:7px}
+#ihf .dots i{width:10px;height:10px;border-radius:3px;background:var(--stroke)}
+#ihf .dots i:first-child{background:var(--accent)}
+#ihf .term-title{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ihf .tag{font-size:10px;color:var(--accent);border:1px solid var(--stroke);border-radius:5px;padding:2px 7px}
+#ihf .term-body{padding:18px 16px 16px}
+#ihf .dim{color:var(--muted);font-size:12px;margin-bottom:14px}
+#ihf .output{display:grid}
+#ihf .qa{grid-area:1/1;opacity:0}
+#ihf .q{font:600 15px/1.5 system-ui,-apple-system,'Segoe UI',Ubuntu,sans-serif;color:var(--bright);margin-bottom:8px}
+#ihf .cmd{color:var(--accent);margin-bottom:6px;white-space:nowrap}
+#ihf .cmd .p{color:var(--muted)}
+#ihf .typed{display:inline-block;vertical-align:bottom;white-space:pre}
+#ihf .r{overflow-wrap:anywhere}
+#ihf .seq{display:flex;gap:7px;margin-top:18px}
+#ihf .seq span{position:relative;width:26px;height:3px;border-radius:3px;background:var(--stroke);overflow:hidden}
+#ihf .seq b{position:absolute;inset:0;background:var(--accent);transform-origin:left;transform:scaleX(0)}
+#ihf .footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:20px;padding-top:14px;border-top:1px solid var(--stroke);font-size:12px;color:var(--muted)}
+
+#ihf .scenery{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+#ihf .world{position:absolute;inset:0;opacity:0}
+#ihf .synth .glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 78% 100%,#ff6ad533,transparent 70%),radial-gradient(ellipse 60% 40% at 10% 0%,#7b4dff26,transparent 70%)}
+#ihf .tw{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#ffe6fb;opacity:.5;animation:ihf-tw var(--d) ease-in-out var(--dl) infinite}
+#ihf .sun{position:absolute;right:-46px;top:-34px;width:130px;aspect-ratio:1;border-radius:50%;
+background:linear-gradient(#ffd36e,#ff6ad5 60%,#a43bff);opacity:.22;
+-webkit-mask:repeating-linear-gradient(#000 0 9px,transparent 9px 13px);mask:repeating-linear-gradient(#000 0 9px,transparent 9px 13px);animation:ihf-sun 6s ease-in-out infinite alternate}
+#ihf .floor{position:absolute;left:-30%;right:-30%;bottom:0;height:200px;perspective:220px;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 70%);mask:linear-gradient(transparent,#000 70%)}
+#ihf .grid{position:absolute;inset:-100% 0 0;transform:rotateX(62deg);transform-origin:bottom;opacity:.45;
+background:linear-gradient(90deg,#ff6ad580 1px,transparent 1px) 0 0/48px 48px,linear-gradient(#ff6ad580 1px,transparent 1px) 0 0/48px 48px;animation:ihf-grid 2.4s linear infinite}
+#ihf .drop{position:absolute;top:-40px;width:1.4px;height:var(--h);background:linear-gradient(transparent,#bdefff);opacity:var(--o);transform:rotate(12deg);animation:ihf-drop var(--d) linear var(--dl) infinite}
+#ihf .city{position:absolute;left:0;right:0;bottom:0;height:140px;opacity:.85}
+#ihf .bld{position:absolute;bottom:0;background:linear-gradient(#0e2a35,#071820);border-top:1px solid #1d4150;opacity:.9}
+#ihf .win{position:absolute;width:3px;height:4px;background:#ffe9a8;opacity:.15;animation:ihf-win var(--d) steps(1) var(--dl) infinite}
+#ihf .flash{position:absolute;inset:0;background:#c9f6ff;opacity:0;animation:ihf-flash 9s linear infinite}
+#ihf .heat{position:absolute;inset:0;background:radial-gradient(ellipse 90% 35% at 50% 105%,#ff5a1f40,transparent 70%),radial-gradient(ellipse 40% 25% at 15% 100%,#ffb34730,transparent 70%);animation:ihf-heat 4s ease-in-out infinite alternate}
+#ihf .spark{position:absolute;bottom:-10px;width:var(--s);height:var(--s);border-radius:50%;background:#ffb347;box-shadow:0 0 6px #ff7a2f;animation:ihf-spark var(--d) linear var(--dl) infinite}
+
+@keyframes ihf-tw{50%{opacity:.1}}
+@keyframes ihf-sun{to{transform:translateY(-10px)}}
+@keyframes ihf-grid{to{background-position:0 48px,0 48px}}
+@keyframes ihf-drop{to{transform:translate(-172px,860px) rotate(12deg)}}
+@keyframes ihf-win{0%{opacity:.15}40%{opacity:.75}75%{opacity:.3}}
+@keyframes ihf-flash{0%,88%,90.5%,92%,100%{opacity:0}89%{opacity:.09}91%{opacity:.06}}
+@keyframes ihf-heat{to{opacity:.6}}
+@keyframes ihf-spark{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}70%{opacity:.5}100%{transform:translate(var(--x),-800px);opacity:0}}
+@keyframes ihf-qa{0%{opacity:0;transform:translateY(6px)}1.2000%{opacity:1;transform:none}15.4667%{opacity:1;transform:none}16.6667%,100%{opacity:0}}
+@keyframes ihf-type{0%,1.4000%{clip-path:inset(0 100% 0 0)}4.6000%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes ihf-resp{0%,4.8000%{opacity:0}6.4000%,100%{opacity:1}}
+@keyframes ihf-bar{0%{transform:scaleX(0)}16.6667%{transform:scaleX(1)}16.6767%,100%{transform:scaleX(0)}}
+@keyframes ihf-blink{50%{opacity:0}}
+#ihf .cursor{animation:ihf-blink 1.1s steps(1) infinite}
+#ihf .live i{animation:ihf-blink 2s steps(1) infinite}
+#ihf .qa-0{animation:ihf-qa 42s linear 0.0s infinite}#ihf .qa-0 .typed{animation:ihf-type 42s steps(6) 0.0s infinite}#ihf .qa-0 .r{animation:ihf-resp 42s linear 0.0s infinite}#ihf .seq .s-0{animation:ihf-bar 42s linear 0.0s infinite}
+#ihf .qa-1{animation:ihf-qa 42s linear -35.0s infinite}#ihf .qa-1 .typed{animation:ihf-type 42s steps(16) -35.0s infinite}#ihf .qa-1 .r{animation:ihf-resp 42s linear -35.0s infinite}#ihf .seq .s-1{animation:ihf-bar 42s linear -35.0s infinite}
+#ihf .qa-2{animation:ihf-qa 42s linear -28.0s infinite}#ihf .qa-2 .typed{animation:ihf-type 42s steps(15) -28.0s infinite}#ihf .qa-2 .r{animation:ihf-resp 42s linear -28.0s infinite}#ihf .seq .s-2{animation:ihf-bar 42s linear -28.0s infinite}
+#ihf .qa-3{animation:ihf-qa 42s linear -21.0s infinite}#ihf .qa-3 .typed{animation:ihf-type 42s steps(16) -21.0s infinite}#ihf .qa-3 .r{animation:ihf-resp 42s linear -21.0s infinite}#ihf .seq .s-3{animation:ihf-bar 42s linear -21.0s infinite}
+#ihf .qa-4{animation:ihf-qa 42s linear -14.0s infinite}#ihf .qa-4 .typed{animation:ihf-type 42s steps(17) -14.0s infinite}#ihf .qa-4 .r{animation:ihf-resp 42s linear -14.0s infinite}#ihf .seq .s-4{animation:ihf-bar 42s linear -14.0s infinite}
+#ihf .qa-5{animation:ihf-qa 42s linear -7.0s infinite}#ihf .qa-5 .typed{animation:ihf-type 42s steps(18) -7.0s infinite}#ihf .qa-5 .r{animation:ihf-resp 42s linear -7.0s infinite}#ihf .seq .s-5{animation:ihf-bar 42s linear -7.0s infinite}
+@keyframes ihf-scene{0%{opacity:0}3.0000%{opacity:1}32.3333%{opacity:1}35.3333%,100%{opacity:0}}
+#ihf .synth,#ihf .sn-synth{animation:ihf-scene 42s linear -0.00s infinite}
+#ihf .rain,#ihf .sn-rain{animation:ihf-scene 42s linear -28.00s infinite}
+#ihf .ember,#ihf .sn-ember{animation:ihf-scene 42s linear -14.00s infinite}
+@keyframes ihf-theme{0.0000%{--bg:#140a24;--panel:#1c1033;--panel2:#170c2b;--stroke:#3d2763;--muted:#b39ad1;--text:#f3e9ff;--accent:#ff6ad5;--bright:#ffd6f4}33.3333%{--bg:#06161d;--panel:#0b2029;--panel2:#081b23;--stroke:#1d4150;--muted:#8fb5c2;--text:#e3f6fb;--accent:#38d9f5;--bright:#c9f6ff}66.6667%{--bg:#1a0c08;--panel:#26130d;--panel2:#200f0a;--stroke:#55291b;--muted:#d1a08a;--text:#fff0e8;--accent:#ff8a4c;--bright:#ffd9c2}100%{--bg:#140a24;--panel:#1c1033;--panel2:#170c2b;--stroke:#3d2763;--muted:#b39ad1;--text:#f3e9ff;--accent:#ff6ad5;--bright:#ffd6f4}}
+#ihf{animation:ihf-theme 42s steps(1,end) -0.0s infinite}
+]]></style>
+<div id="ihf"><div class="scenery" aria-hidden="true"><div class="world synth"><div class="glow"></div><i class="tw" style="left:81.1%;top:42.5%;--d:5.3s;--dl:-3.2s;--s:1.5px"></i><i class="tw" style="left:98.8%;top:41.0%;--d:3.3s;--dl:-3.9s;--s:2.0px"></i><i class="tw" style="left:36.6%;top:46.1%;--d:5.9s;--dl:-2.9s;--s:1.4px"></i><i class="tw" style="left:52.0%;top:41.2%;--d:3.9s;--dl:-4.2s;--s:2.0px"></i><i class="tw" style="left:22.4%;top:25.5%;--d:4.7s;--dl:-5.5s;--s:1.9px"></i><i class="tw" style="left:51.3%;top:50.2%;--d:5.7s;--dl:-0.2s;--s:1.9px"></i><i class="tw" style="left:4.8%;top:37.7%;--d:2.3s;--dl:-2.8s;--s:1.2px"></i><i class="tw" style="left:42.9%;top:23.2%;--d:5.1s;--dl:-5.4s;--s:1.3px"></i><i class="tw" style="left:3.5%;top:52.4%;--d:2.3s;--dl:-0.0s;--s:1.6px"></i><i class="tw" style="left:34.3%;top:49.1%;--d:2.5s;--dl:-2.1s;--s:1.7px"></i><i class="tw" style="left:21.0%;top:49.8%;--d:5.8s;--dl:-0.6s;--s:1.6px"></i><i class="tw" style="left:81.7%;top:10.9%;--d:2.3s;--dl:-3.6s;--s:2.4px"></i><i class="tw" style="left:28.8%;top:12.2%;--d:3.8s;--dl:-1.1s;--s:1.7px"></i><i class="tw" style="left:96.7%;top:10.8%;--d:3.8s;--dl:-1.6s;--s:2.1px"></i><i class="tw" style="left:3.8%;top:6.2%;--d:2.1s;--dl:-4.7s;--s:1.6px"></i><i class="tw" style="left:60.0%;top:43.2%;--d:4.5s;--dl:-5.4s;--s:2.2px"></i><i class="tw" style="left:55.9%;top:29.9%;--d:5.3s;--dl:-4.3s;--s:1.6px"></i><i class="tw" style="left:38.8%;top:45.0%;--d:5.4s;--dl:-3.4s;--s:1.7px"></i><i class="tw" style="left:54.3%;top:24.8%;--d:2.4s;--dl:-2.2s;--s:2.2px"></i><i class="tw" style="left:10.7%;top:53.1%;--d:5.2s;--dl:-1.6s;--s:1.1px"></i><i class="tw" style="left:55.5%;top:1.2%;--d:5.8s;--dl:-1.5s;--s:2.1px"></i><i class="tw" style="left:36.9%;top:38.7%;--d:2.4s;--dl:-5.5s;--s:1.5px"></i><i class="tw" style="left:40.9%;top:3.6%;--d:3.3s;--dl:-2.2s;--s:1.2px"></i><i class="tw" style="left:37.9%;top:3.8%;--d:3.7s;--dl:-1.1s;--s:1.1px"></i><i class="tw" style="left:62.7%;top:53.6%;--d:2.8s;--dl:-4.5s;--s:2.4px"></i><i class="tw" style="left:88.2%;top:16.9%;--d:4.2s;--dl:-0.8s;--s:1.8px"></i><i class="tw" style="left:98.2%;top:39.1%;--d:4.9s;--dl:-1.4s;--s:1.4px"></i><i class="tw" style="left:74.6%;top:49.9%;--d:2.9s;--dl:-4.4s;--s:1.1px"></i><i class="tw" style="left:3.3%;top:23.0%;--d:5.9s;--dl:-3.6s;--s:1.1px"></i><i class="tw" style="left:95.3%;top:45.9%;--d:5.0s;--dl:-2.2s;--s:1.6px"></i><i class="tw" style="left:84.3%;top:52.2%;--d:3.7s;--dl:-1.9s;--s:1.2px"></i><i class="tw" style="left:97.9%;top:22.2%;--d:4.9s;--dl:-5.9s;--s:1.6px"></i><i class="tw" style="left:4.8%;top:7.1%;--d:2.2s;--dl:-4.8s;--s:1.5px"></i><i class="tw" style="left:15.0%;top:5.9%;--d:3.6s;--dl:-5.1s;--s:1.9px"></i><i class="tw" style="left:8.3%;top:1.5%;--d:2.0s;--dl:-4.2s;--s:2.1px"></i><i class="tw" style="left:52.7%;top:42.3%;--d:2.5s;--dl:-1.4s;--s:2.3px"></i><i class="tw" style="left:82.3%;top:8.1%;--d:3.8s;--dl:-4.1s;--s:2.0px"></i><i class="tw" style="left:26.0%;top:30.1%;--d:3.2s;--dl:-5.8s;--s:1.3px"></i><i class="tw" style="left:72.1%;top:43.9%;--d:4.8s;--dl:-4.6s;--s:2.3px"></i><i class="tw" style="left:47.0%;top:15.8%;--d:5.7s;--dl:-4.0s;--s:1.0px"></i><div class="sun"></div><div class="floor"><div class="grid"></div></div></div><div class="world rain"><i class="drop" style="left:68.4%;--d:0.98s;--dl:-0.57s;--h:17px;--o:0.17"></i><i class="drop" style="left:51.0%;--d:1.29s;--dl:-0.19s;--h:30px;--o:0.39"></i><i class="drop" style="left:-5.8%;--d:1.02s;--dl:-0.37s;--h:20px;--o:0.44"></i><i class="drop" style="left:-0.2%;--d:0.88s;--dl:-0.93s;--h:29px;--o:0.38"></i><i class="drop" style="left:3.3%;--d:0.96s;--dl:-1.34s;--h:16px;--o:0.36"></i><i class="drop" style="left:91.8%;--d:1.07s;--dl:-0.95s;--h:24px;--o:0.29"></i><i class="drop" style="left:18.8%;--d:0.73s;--dl:-0.20s;--h:29px;--o:0.38"></i><i class="drop" style="left:92.2%;--d:0.74s;--dl:-0.66s;--h:20px;--o:0.19"></i><i class="drop" style="left:59.9%;--d:0.85s;--dl:-0.96s;--h:25px;--o:0.28"></i><i class="drop" style="left:42.6%;--d:0.84s;--dl:-0.37s;--h:24px;--o:0.42"></i><i class="drop" style="left:20.5%;--d:0.81s;--dl:-0.68s;--h:29px;--o:0.16"></i><i class="drop" style="left:81.3%;--d:1.39s;--dl:-0.11s;--h:26px;--o:0.24"></i><i class="drop" style="left:67.5%;--d:1.12s;--dl:-1.15s;--h:25px;--o:0.36"></i><i class="drop" style="left:28.3%;--d:0.82s;--dl:-0.28s;--h:25px;--o:0.42"></i><i class="drop" style="left:-4.8%;--d:0.77s;--dl:-0.32s;--h:26px;--o:0.34"></i><i class="drop" style="left:96.9%;--d:1.04s;--dl:-1.29s;--h:29px;--o:0.29"></i><i class="drop" style="left:1.5%;--d:1.30s;--dl:-0.98s;--h:18px;--o:0.44"></i><i class="drop" style="left:72.9%;--d:0.87s;--dl:-1.17s;--h:27px;--o:0.19"></i><i class="drop" style="left:50.7%;--d:0.90s;--dl:-0.43s;--h:17px;--o:0.32"></i><i class="drop" style="left:31.0%;--d:1.26s;--dl:-0.07s;--h:30px;--o:0.41"></i><i class="drop" style="left:-6.0%;--d:1.18s;--dl:-0.18s;--h:15px;--o:0.16"></i><i class="drop" style="left:80.9%;--d:1.08s;--dl:-1.01s;--h:17px;--o:0.27"></i><i class="drop" style="left:13.3%;--d:1.37s;--dl:-1.09s;--h:17px;--o:0.43"></i><i class="drop" style="left:20.9%;--d:0.99s;--dl:-1.18s;--h:19px;--o:0.44"></i><i class="drop" style="left:100.2%;--d:1.27s;--dl:-0.75s;--h:26px;--o:0.36"></i><i class="drop" style="left:21.1%;--d:0.92s;--dl:-1.10s;--h:29px;--o:0.15"></i><i class="drop" style="left:56.1%;--d:1.35s;--dl:-0.08s;--h:23px;--o:0.21"></i><i class="drop" style="left:51.2%;--d:1.05s;--dl:-0.11s;--h:19px;--o:0.20"></i><i class="drop" style="left:18.5%;--d:0.97s;--dl:-0.31s;--h:15px;--o:0.31"></i><i class="drop" style="left:67.3%;--d:0.91s;--dl:-0.08s;--h:22px;--o:0.25"></i><i class="drop" style="left:11.2%;--d:1.01s;--dl:-1.15s;--h:17px;--o:0.29"></i><i class="drop" style="left:89.2%;--d:0.84s;--dl:-0.04s;--h:27px;--o:0.23"></i><i class="drop" style="left:87.6%;--d:0.93s;--dl:-0.64s;--h:24px;--o:0.43"></i><i class="drop" style="left:1.5%;--d:1.17s;--dl:-1.07s;--h:20px;--o:0.20"></i><i class="drop" style="left:35.2%;--d:1.37s;--dl:-0.04s;--h:18px;--o:0.38"></i><i class="drop" style="left:71.6%;--d:0.81s;--dl:-0.92s;--h:26px;--o:0.26"></i><i class="drop" style="left:45.0%;--d:1.37s;--dl:-0.66s;--h:29px;--o:0.34"></i><i class="drop" style="left:30.9%;--d:1.20s;--dl:-1.32s;--h:26px;--o:0.22"></i><i class="drop" style="left:31.0%;--d:1.35s;--dl:-0.88s;--h:29px;--o:0.32"></i><i class="drop" style="left:99.7%;--d:1.20s;--dl:-0.82s;--h:23px;--o:0.38"></i><i class="drop" style="left:92.1%;--d:0.94s;--dl:-0.18s;--h:25px;--o:0.30"></i><i class="drop" style="left:86.3%;--d:1.27s;--dl:-0.23s;--h:26px;--o:0.17"></i><i class="drop" style="left:9.4%;--d:1.03s;--dl:-1.31s;--h:30px;--o:0.44"></i><i class="drop" style="left:83.8%;--d:0.87s;--dl:-1.36s;--h:21px;--o:0.34"></i><i class="drop" style="left:50.7%;--d:1.08s;--dl:-0.24s;--h:18px;--o:0.35"></i><i class="drop" style="left:88.6%;--d:1.15s;--dl:-0.33s;--h:16px;--o:0.38"></i><i class="drop" style="left:82.7%;--d:1.07s;--dl:-0.55s;--h:21px;--o:0.36"></i><i class="drop" style="left:61.8%;--d:1.31s;--dl:-1.28s;--h:28px;--o:0.29"></i><i class="drop" style="left:58.7%;--d:1.23s;--dl:-0.74s;--h:18px;--o:0.21"></i><i class="drop" style="left:62.3%;--d:1.24s;--dl:-1.32s;--h:18px;--o:0.25"></i><i class="drop" style="left:35.9%;--d:0.79s;--dl:-1.35s;--h:19px;--o:0.26"></i><i class="drop" style="left:67.4%;--d:0.81s;--dl:-0.93s;--h:30px;--o:0.26"></i><i class="drop" style="left:31.9%;--d:1.13s;--dl:-0.91s;--h:24px;--o:0.23"></i><i class="drop" style="left:75.0%;--d:1.26s;--dl:-1.18s;--h:18px;--o:0.40"></i><i class="drop" style="left:20.2%;--d:1.10s;--dl:-1.31s;--h:27px;--o:0.20"></i><i class="drop" style="left:57.3%;--d:0.97s;--dl:-0.47s;--h:29px;--o:0.16"></i><i class="drop" style="left:19.1%;--d:1.18s;--dl:-0.99s;--h:23px;--o:0.23"></i><i class="drop" style="left:42.8%;--d:0.84s;--dl:-1.39s;--h:23px;--o:0.26"></i><i class="drop" style="left:17.5%;--d:0.72s;--dl:-1.15s;--h:17px;--o:0.35"></i><i class="drop" style="left:29.5%;--d:1.38s;--dl:-0.11s;--h:18px;--o:0.23"></i><i class="drop" style="left:31.8%;--d:1.37s;--dl:-1.17s;--h:23px;--o:0.37"></i><i class="drop" style="left:59.7%;--d:1.39s;--dl:-0.81s;--h:23px;--o:0.43"></i><i class="drop" style="left:-3.8%;--d:1.30s;--dl:-0.64s;--h:21px;--o:0.19"></i><i class="drop" style="left:39.5%;--d:0.87s;--dl:-0.25s;--h:22px;--o:0.19"></i><i class="drop" style="left:1.3%;--d:0.73s;--dl:-0.54s;--h:24px;--o:0.44"></i><i class="drop" style="left:101.6%;--d:0.89s;--dl:-1.11s;--h:27px;--o:0.29"></i><i class="drop" style="left:19.1%;--d:1.10s;--dl:-0.53s;--h:22px;--o:0.19"></i><i class="drop" style="left:86.5%;--d:1.03s;--dl:-0.56s;--h:21px;--o:0.34"></i><i class="drop" style="left:8.0%;--d:1.05s;--dl:-1.11s;--h:26px;--o:0.19"></i><i class="drop" style="left:86.7%;--d:1.02s;--dl:-0.42s;--h:21px;--o:0.22"></i><div class="city"><b class="bld" style="left:0.0%;width:5.2%;height:69px"><i class="win" style="left:67%;top:15%;--d:5.6s;--dl:-0.1s"></i><i class="win" style="left:16%;top:21%;--d:7.3s;--dl:-2.9s"></i><i class="win" style="left:49%;top:77%;--d:7.6s;--dl:-2.7s"></i></b><b class="bld" style="left:6.2%;width:8.3%;height:78px"><i class="win" style="left:18%;top:78%;--d:7.6s;--dl:-2.1s"></i><i class="win" style="left:57%;top:47%;--d:6.0s;--dl:-8.9s"></i><i class="win" style="left:21%;top:58%;--d:8.5s;--dl:-4.1s"></i></b><b class="bld" style="left:15.3%;width:6.7%;height:114px"><i class="win" style="left:22%;top:21%;--d:6.1s;--dl:-8.4s"></i><i class="win" style="left:32%;top:26%;--d:7.5s;--dl:-1.1s"></i><i class="win" style="left:21%;top:49%;--d:7.8s;--dl:-1.2s"></i><i class="win" style="left:36%;top:54%;--d:4.4s;--dl:-7.4s"></i><i class="win" style="left:61%;top:66%;--d:8.3s;--dl:-6.4s"></i></b><b class="bld" style="left:22.9%;width:6.1%;height:104px"><i class="win" style="left:58%;top:20%;--d:3.1s;--dl:-3.5s"></i><i class="win" style="left:61%;top:73%;--d:8.6s;--dl:-1.5s"></i><i class="win" style="left:26%;top:73%;--d:7.9s;--dl:-0.3s"></i><i class="win" style="left:56%;top:83%;--d:5.3s;--dl:-0.6s"></i></b><b class="bld" style="left:29.9%;width:6.0%;height:61px"><i class="win" style="left:48%;top:58%;--d:3.5s;--dl:-3.1s"></i><i class="win" style="left:21%;top:22%;--d:5.8s;--dl:-6.5s"></i></b><b class="bld" style="left:36.4%;width:4.4%;height:71px"><i class="win" style="left:43%;top:52%;--d:5.8s;--dl:-6.7s"></i><i class="win" style="left:15%;top:46%;--d:8.5s;--dl:-1.6s"></i><i class="win" style="left:44%;top:82%;--d:4.3s;--dl:-0.3s"></i></b><b class="bld" style="left:41.6%;width:7.4%;height:67px"><i class="win" style="left:64%;top:20%;--d:6.8s;--dl:-3.2s"></i><i class="win" style="left:58%;top:44%;--d:4.6s;--dl:-4.2s"></i><i class="win" style="left:67%;top:78%;--d:8.5s;--dl:-3.4s"></i></b><b class="bld" style="left:50.3%;width:7.8%;height:92px"><i class="win" style="left:51%;top:37%;--d:8.1s;--dl:-1.2s"></i><i class="win" style="left:39%;top:32%;--d:4.0s;--dl:-6.5s"></i><i class="win" style="left:58%;top:70%;--d:6.0s;--dl:-8.9s"></i><i class="win" style="left:53%;top:70%;--d:7.8s;--dl:-2.9s"></i></b><b class="bld" style="left:59.4%;width:7.6%;height:108px"><i class="win" style="left:54%;top:53%;--d:8.3s;--dl:-8.2s"></i><i class="win" style="left:26%;top:44%;--d:3.0s;--dl:-7.9s"></i><i class="win" style="left:17%;top:59%;--d:3.4s;--dl:-5.3s"></i><i class="win" style="left:53%;top:54%;--d:8.8s;--dl:-3.8s"></i></b><b class="bld" style="left:67.4%;width:7.7%;height:114px"><i class="win" style="left:60%;top:15%;--d:4.5s;--dl:-8.8s"></i><i class="win" style="left:57%;top:63%;--d:6.0s;--dl:-5.8s"></i><i class="win" style="left:64%;top:50%;--d:4.3s;--dl:-2.9s"></i><i class="win" style="left:67%;top:31%;--d:5.2s;--dl:-2.0s"></i><i class="win" style="left:47%;top:61%;--d:7.5s;--dl:-7.8s"></i></b><b class="bld" style="left:76.0%;width:6.3%;height:59px"><i class="win" style="left:28%;top:54%;--d:6.0s;--dl:-4.9s"></i><i class="win" style="left:65%;top:81%;--d:6.1s;--dl:-4.2s"></i></b><b class="bld" style="left:83.1%;width:8.4%;height:113px"><i class="win" style="left:61%;top:76%;--d:8.0s;--dl:-7.5s"></i><i class="win" style="left:57%;top:17%;--d:4.3s;--dl:-8.1s"></i><i class="win" style="left:48%;top:28%;--d:4.7s;--dl:-5.2s"></i><i class="win" style="left:37%;top:84%;--d:3.7s;--dl:-4.1s"></i><i class="win" style="left:25%;top:19%;--d:8.8s;--dl:-7.0s"></i></b><b class="bld" style="left:92.2%;width:7.1%;height:111px"><i class="win" style="left:43%;top:79%;--d:9.0s;--dl:-8.1s"></i><i class="win" style="left:35%;top:20%;--d:7.1s;--dl:-8.9s"></i><i class="win" style="left:67%;top:66%;--d:7.6s;--dl:-2.3s"></i><i class="win" style="left:35%;top:62%;--d:3.5s;--dl:-5.4s"></i><i class="win" style="left:23%;top:32%;--d:4.0s;--dl:-0.2s"></i></b></div><div class="flash"></div></div><div class="world ember"><div class="heat"></div><i class="spark" style="left:82.3%;--d:8.0s;--dl:-2.8s;--s:1.6px;--x:-39px"></i><i class="spark" style="left:18.7%;--d:7.7s;--dl:-8.3s;--s:3.9px;--x:-53px"></i><i class="spark" style="left:87.0%;--d:9.4s;--dl:-1.5s;--s:3.6px;--x:41px"></i><i class="spark" style="left:7.0%;--d:7.1s;--dl:-11.1s;--s:3.8px;--x:-24px"></i><i class="spark" style="left:14.1%;--d:6.2s;--dl:-2.3s;--s:2.9px;--x:-49px"></i><i class="spark" style="left:4.2%;--d:6.5s;--dl:-6.7s;--s:2.7px;--x:7px"></i><i class="spark" style="left:76.4%;--d:7.3s;--dl:-7.3s;--s:2.5px;--x:-24px"></i><i class="spark" style="left:9.8%;--d:10.5s;--dl:-1.4s;--s:3.0px;--x:23px"></i><i class="spark" style="left:16.4%;--d:11.7s;--dl:-5.4s;--s:1.9px;--x:-17px"></i><i class="spark" style="left:15.1%;--d:12.7s;--dl:-7.1s;--s:2.7px;--x:32px"></i><i class="spark" style="left:58.3%;--d:11.9s;--dl:-7.0s;--s:1.5px;--x:-13px"></i><i class="spark" style="left:61.5%;--d:7.4s;--dl:-7.0s;--s:2.7px;--x:-59px"></i><i class="spark" style="left:33.3%;--d:12.7s;--dl:-8.6s;--s:2.6px;--x:-26px"></i><i class="spark" style="left:92.1%;--d:6.9s;--dl:-12.5s;--s:2.9px;--x:40px"></i><i class="spark" style="left:15.5%;--d:10.7s;--dl:-5.6s;--s:3.3px;--x:15px"></i><i class="spark" style="left:16.6%;--d:9.1s;--dl:-12.8s;--s:1.7px;--x:8px"></i><i class="spark" style="left:44.2%;--d:9.5s;--dl:-8.3s;--s:3.7px;--x:-25px"></i><i class="spark" style="left:38.7%;--d:10.8s;--dl:-9.8s;--s:3.6px;--x:-9px"></i><i class="spark" style="left:28.6%;--d:7.8s;--dl:-4.0s;--s:3.1px;--x:14px"></i><i class="spark" style="left:69.7%;--d:6.0s;--dl:-0.4s;--s:2.3px;--x:32px"></i><i class="spark" style="left:36.9%;--d:9.5s;--dl:-10.8s;--s:2.6px;--x:-60px"></i><i class="spark" style="left:93.2%;--d:11.5s;--dl:-1.6s;--s:2.4px;--x:-9px"></i><i class="spark" style="left:27.3%;--d:8.6s;--dl:-2.6s;--s:2.5px;--x:-7px"></i><i class="spark" style="left:56.8%;--d:9.1s;--dl:-9.6s;--s:2.7px;--x:-3px"></i><i class="spark" style="left:32.6%;--d:8.6s;--dl:-0.7s;--s:2.3px;--x:-45px"></i><i class="spark" style="left:52.9%;--d:8.8s;--dl:-9.4s;--s:3.9px;--x:42px"></i><i class="spark" style="left:59.4%;--d:9.8s;--dl:-10.1s;--s:1.9px;--x:9px"></i><i class="spark" style="left:57.4%;--d:8.4s;--dl:-11.8s;--s:3.9px;--x:57px"></i><i class="spark" style="left:88.0%;--d:10.8s;--dl:-9.3s;--s:3.5px;--x:35px"></i><i class="spark" style="left:7.6%;--d:11.4s;--dl:-6.5s;--s:3.3px;--x:-12px"></i><i class="spark" style="left:36.6%;--d:6.9s;--dl:-10.0s;--s:2.6px;--x:6px"></i><i class="spark" style="left:79.1%;--d:8.8s;--dl:-11.9s;--s:3.6px;--x:51px"></i><i class="spark" style="left:48.0%;--d:7.1s;--dl:-1.2s;--s:3.7px;--x:19px"></i><i class="spark" style="left:8.4%;--d:9.4s;--dl:-8.6s;--s:3.8px;--x:27px"></i><i class="spark" style="left:39.5%;--d:11.0s;--dl:-4.5s;--s:2.1px;--x:-43px"></i><i class="spark" style="left:38.9%;--d:7.6s;--dl:-5.6s;--s:2.6px;--x:-44px"></i><i class="spark" style="left:96.7%;--d:11.1s;--dl:-12.3s;--s:3.6px;--x:-37px"></i><i class="spark" style="left:49.0%;--d:6.7s;--dl:-2.1s;--s:2.4px;--x:49px"></i><i class="spark" style="left:62.1%;--d:11.1s;--dl:-7.8s;--s:3.9px;--x:-3px"></i><i class="spark" style="left:44.5%;--d:10.6s;--dl:-1.1s;--s:2.4px;--x:31px"></i><i class="spark" style="left:48.5%;--d:11.5s;--dl:-3.2s;--s:2.5px;--x:-5px"></i><i class="spark" style="left:30.0%;--d:6.7s;--dl:-7.5s;--s:2.1px;--x:-13px"></i><i class="spark" style="left:63.0%;--d:12.1s;--dl:-4.3s;--s:1.6px;--x:-37px"></i><i class="spark" style="left:51.8%;--d:10.6s;--dl:-4.5s;--s:2.3px;--x:-25px"></i><i class="spark" style="left:24.9%;--d:9.9s;--dl:-3.8s;--s:3.4px;--x:21px"></i><i class="spark" style="left:22.3%;--d:7.8s;--dl:-11.3s;--s:3.5px;--x:25px"></i><i class="spark" style="left:87.6%;--d:10.7s;--dl:-2.4s;--s:2.7px;--x:50px"></i><i class="spark" style="left:19.0%;--d:7.5s;--dl:-3.6s;--s:3.8px;--x:-45px"></i><i class="spark" style="left:53.5%;--d:9.8s;--dl:-2.9s;--s:2.1px;--x:23px"></i><i class="spark" style="left:58.3%;--d:6.1s;--dl:-5.5s;--s:4.0px;--x:-56px"></i><i class="spark" style="left:68.5%;--d:10.4s;--dl:-8.5s;--s:3.4px;--x:53px"></i><i class="spark" style="left:61.6%;--d:7.1s;--dl:-10.3s;--s:3.2px;--x:-4px"></i><i class="spark" style="left:64.1%;--d:9.6s;--dl:-11.1s;--s:2.0px;--x:-42px"></i><i class="spark" style="left:13.2%;--d:8.1s;--dl:-10.7s;--s:2.9px;--x:39px"></i><i class="spark" style="left:84.8%;--d:7.3s;--dl:-8.0s;--s:3.5px;--x:59px"></i></div></div>
+<div class="wrap">
+<nav class="nav"><div class="brand">~/ihatefw <span>: terminal personal</span></div>
+<div class="nav-right"><span class="scene-box"><span class="scene-name sn-synth">Synthwave</span><span class="scene-name sn-rain">Lluvia</span><span class="scene-name sn-ember">Brasas</span></span></div></nav>
+<section><div class="eyebrow">[ CONEXIÓN ESTABLECIDA ]</div>
+<h1>Hola, soy <span class="name">Bruno</span><span class="cursor">_</span></h1>
+<p class="lead">Ingeniero en Ciberseguridad, conocido como <b>IHATEFW</b>. Resuelvo máquinas, documento cómo lo hice y lo comparto para que empezar en el hacking no sea tan cuesta arriba.</p></section>
+<section class="terminal"><div class="termbar"><div class="dots"><i></i><i></i><i></i></div>
+<div class="term-title">ihatefw@parrot: ~/sobre-mi</div><span class="tag">PERFIL</span></div>
+<div class="term-body"><div class="dim">curiosidad.sh en ejecución…</div>
+<div class="output"><div class="qa qa-0"><div class="q">¿Quién eres?</div><div class="cmd"><span class="p">ihatefw@parrot:~$ </span><span class="typed">whoami</span></div><div class="r">Bruno Marín Espinoza, Ingeniero en Ciberseguridad. Llevo unos 7 años metido en el hacking ético y la seguridad ofensiva.</div></div><div class="qa qa-1"><div class="q">¿Dónde practicas?</div><div class="cmd"><span class="p">ihatefw@parrot:~$ </span><span class="typed">ls ~/plataformas</span></div><div class="r">HackTheBox, TryHackMe y DockerLabs. Cada máquina resuelta termina convertida en apuntes.</div></div><div class="qa qa-2"><div class="q">¿Por qué escribes writeups?</div><div class="cmd"><span class="p">ihatefw@parrot:~$ </span><span class="typed">cat writeups.md</span></div><div class="r">Porque a mí también me costó empezar. Explico paso a paso las máquinas más sencillas para que logres tus primeros hackeos.</div></div><div class="qa qa-3"><div class="q">¿Y el lado defensivo?</div><div class="cmd"><span class="p">ihatefw@parrot:~$ </span><span class="typed">fortinet --certs</span></div><div class="r">Fortinet NSE 1-3, FCF y FCA, además de auditoría e ISO 27001. Atacar ayuda a entender cómo defender.</div></div><div class="qa qa-4"><div class="q">¿Qué estás construyendo?</div><div class="cmd"><span class="p">ihatefw@parrot:~$ </span><span class="typed">docker compose up</span></div><div class="r">Laboratorios en Docker para enseñar a detectar y parchear vulnerabilidades, siempre en entornos aislados.</div></div><div class="qa qa-5"><div class="q">¿Cómo te contacto?</div><div class="cmd"><span class="p">ihatefw@parrot:~$ </span><span class="typed">contact --linkedin</span></div><div class="r">Escríbeme por LinkedIn (/in/ihatefw). Si estás empezando en ciberseguridad, encantado de ayudarte.</div></div></div><div class="seq"><span><b class="s-0"></b></span><span><b class="s-1"></b></span><span><b class="s-2"></b></span><span><b class="s-3"></b></span><span><b class="s-4"></b></span><span><b class="s-5"></b></span></div></div></section>
+<footer class="footer"><span>© IHATEFW · Bruno Marín Espinoza</span><span>HackTheBox · TryHackMe · DockerLabs</span></footer>
+</div></div></div></foreignObject></svg>
