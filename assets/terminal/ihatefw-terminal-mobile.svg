@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600" role="img" aria-labelledby="t d" font-family="ui-monospace,'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace">
+<title id="t">IHATEFW · Bruno Marín Espinoza</title>
+<desc id="d">Terminal: Ingeniero en Ciberseguridad. Seguridad ofensiva, Linux, blue team Fortinet, CTF en HackTheBox, TryHackMe y DockerLabs, writeups para principiantes e ISO 27001. 7 años rompiendo máquinas para aprender a defenderlas.</desc>
+<defs><style>
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.sweep{transform-origin:var(--cx) var(--cy);animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.blip{animation:blip 4s ease-out infinite;opacity:0}
+@keyframes blip{0%{opacity:0}6%{opacity:1}60%{opacity:.15}100%{opacity:0}}
+.scan{animation:scan 6s linear infinite}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(600px)}}
+.g1{animation:g1 5s steps(1) infinite}
+.g2{animation:g2 5s steps(1) infinite}
+@keyframes g1{0%,92%,100%{transform:none;opacity:0}93%{transform:translate(-3px,1px);opacity:.8}95%{transform:translate(2px,-1px);opacity:.8}97%{opacity:0}}
+@keyframes g2{0%,92%,100%{transform:none;opacity:0}94%{transform:translate(3px,-1px);opacity:.8}96%{transform:translate(-2px,1px);opacity:.8}98%{opacity:0}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+</style>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#00ff9c" stroke-opacity=".05"/></pattern>
+<linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset="1" stop-color="#00ff9c" stop-opacity=".07"/></linearGradient>
+<linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset="1" stop-color="#00ff9c" stop-opacity=".55"/></linearGradient>
+<clipPath id="c0"><rect x="211.0" y="187" height="21" width="0"><animate attributeName="width" from="0" to="160.5" begin="1.10s" dur="0.90s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="31.0" y="208" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="2.25s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="31.0" y="229" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="2.50s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="31.0" y="250" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="2.75s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="31.0" y="271" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.00s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c5"><rect x="31.0" y="292" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.25s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c6"><rect x="31.0" y="313" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.50s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c7"><rect x="31.0" y="334" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="3.75s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c9"><rect x="211.0" y="376" height="21" width="0"><animate attributeName="width" from="0" to="113.6" begin="4.65s" dur="0.63s" fill="freeze"/></rect></clipPath>
+<clipPath id="c10"><rect x="31.0" y="397" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="5.53s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c11"><rect x="31.0" y="418" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="5.78s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c12"><rect x="31.0" y="439" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="6.03s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c13"><rect x="31.0" y="460" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="6.28s" dur="0.18s" fill="freeze"/></rect></clipPath>
+<clipPath id="c15"><rect x="211.0" y="502" height="21" width="0"><animate attributeName="width" from="0" to="66.6" begin="7.18s" dur="0.40s" fill="freeze"/></rect></clipPath>
+<clipPath id="c16"><rect x="31.0" y="523" height="21" width="0"><animate attributeName="width" from="0" to="416.0" begin="7.83s" dur="0.18s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="480" height="600" rx="14" fill="#06080c"/>
+<rect width="480" height="600" rx="14" fill="url(#grid)"/>
+<text x="16" y="24" font-size="10" fill="#6b8794" letter-spacing="2">// ACCESO CONCEDIDO</text>
+<text class="g1" x="16" y="64" font-size="38" font-weight="800" fill="#ff3b5c">IHATEFW</text>
+<text class="g2" x="16" y="64" font-size="38" font-weight="800" fill="#2de2e6">IHATEFW</text>
+<text x="16" y="64" font-size="38" font-weight="800" fill="#00ff9c" letter-spacing="1">IHATEFW<tspan fill="#ff3b5c">_</tspan></text>
+<text x="16" y="88" font-size="13" fill="#d7e6ee">Bruno Marín Espinoza</text>
+<text x="16" y="108" font-size="12" fill="#6b8794">Ingeniero en Ciberseguridad · Red Team</text>
+<rect x="16" y="138" width="448" height="446" rx="10" fill="#0b1017" stroke="#1d2b36"/>
+<path d="M16 174V148a10 10 0 0 1 10-10H454a10 10 0 0 1 10 10V174Z" fill="#0f1620"/>
+<line x1="16" y1="174" x2="464" y2="174" stroke="#1d2b36"/>
+<circle cx="34" cy="156" r="5" fill="#ff3b5c" fill-opacity=".85"/>
+<circle cx="50" cy="156" r="5" fill="#ffb547" fill-opacity=".85"/>
+<circle cx="66" cy="156" r="5" fill="#00ff9c" fill-opacity=".85"/>
+<text x="240.0" y="160" font-size="11" fill="#6b8794" text-anchor="middle">ihatefw@parrot: ~ — zsh</text>
+<g clip-path="url(#c0)">
+<text x="32" y="200" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
+<text x="212.0" y="200" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">nmap -sV bruno.marin</tspan></text>
+</g>
+<g clip-path="url(#c1)">
+<text x="32.0" y="221" font-size="13" xml:space="preserve"><tspan fill="#2de2e6">PORT      STATE SERVICE</tspan></text>
+</g>
+<g clip-path="url(#c2)">
+<text x="32.0" y="242" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">21/tcp    </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">ofensiva</tspan></text>
+</g>
+<g clip-path="url(#c3)">
+<text x="32.0" y="263" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">22/tcp    </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">linux</tspan></text>
+</g>
+<g clip-path="url(#c4)">
+<text x="32.0" y="284" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">443/tcp   </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">blue-team</tspan></text>
+</g>
+<g clip-path="url(#c5)">
+<text x="32.0" y="305" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">1337/tcp  </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">ctf (HTB·THM·DL)</tspan></text>
+</g>
+<g clip-path="url(#c6)">
+<text x="32.0" y="326" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">8080/tcp  </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">writeups</tspan></text>
+</g>
+<g clip-path="url(#c7)">
+<text x="32.0" y="347" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">27001/tcp </tspan><tspan fill="#00ff9c">open  </tspan><tspan fill="#ffb547">iso-27001</tspan></text>
+</g>
+<g clip-path="url(#c9)">
+<text x="32" y="389" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
+<text x="212.0" y="389" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">cat mision.txt</tspan></text>
+</g>
+<g clip-path="url(#c10)">
+<text x="32.0" y="410" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">&gt; 7 años rompiendo máquinas</tspan></text>
+</g>
+<g clip-path="url(#c11)">
+<text x="32.0" y="431" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">  para aprender a defenderlas.</tspan></text>
+</g>
+<g clip-path="url(#c12)">
+<text x="32.0" y="452" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">&gt; Writeups para tus primeros</tspan></text>
+</g>
+<g clip-path="url(#c13)">
+<text x="32.0" y="473" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">  hackeos, paso a paso.</tspan></text>
+</g>
+<g clip-path="url(#c15)">
+<text x="32" y="515" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
+<text x="212.0" y="515" font-size="13" xml:space="preserve"><tspan fill="#d7e6ee">./status</tspan></text>
+</g>
+<g clip-path="url(#c16)">
+<text x="32.0" y="536" font-size="13" xml:space="preserve"><tspan fill="#00ff9c">[+] </tspan><tspan fill="#d7e6ee">17 credenciales · online</tspan></text>
+</g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="8.38s" fill="freeze"/>
+<text x="32" y="557" font-size="13"><tspan fill="#ff3b5c">[</tspan><tspan fill="#00ff9c">ihatefw</tspan><tspan fill="#ffb547">@</tspan><tspan fill="#2de2e6">parrot</tspan><tspan fill="#ff3b5c">]─[</tspan><tspan fill="#00ff9c">~</tspan><tspan fill="#ff3b5c">]</tspan><tspan fill="#ffb547"> $ </tspan></text>
+<rect class="blink" x="212.0" y="546" width="7.8" height="15" fill="#00ff9c"/>
+</g>
+<rect class="scan" x="0" y="0" width="480" height="40" fill="url(#scanG)"/>
+<rect x=".5" y=".5" width="479" height="599" rx="14" fill="none" stroke="#00ff9c" stroke-opacity=".25"/>
+</svg>
