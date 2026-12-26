@@ -15,7 +15,7 @@
 
 # 🎖️ INSIGNIAS Y CREDENCIALES DIGITALES
 
-<p align="center"><img src="https://img.shields.io/badge/credenciales-17-00FF99?style=flat-square&labelColor=0f0c29"/> <a href="https://www.linkedin.com/in/ihatefw/details/certifications/"><img src="https://img.shields.io/badge/verificar_en-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a></p>
+<p align="center"><img src="https://img.shields.io/badge/credenciales-18-00FF99?style=flat-square&labelColor=0f0c29"/> <a href="https://www.linkedin.com/in/ihatefw/details/certifications/"><img src="https://img.shields.io/badge/verificar_en-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a></p>
 
 ### 🗡️ Hacking & Linux
 
@@ -47,6 +47,18 @@
       <a href="https://www.linkedin.com/in/ihatefw/details/certifications/"><img src="assets/badges/hack4u.png" width="100" height="100" alt="Personalización de Linux"/></a><br/>
       <b>Personalización de Linux</b><br/>
       <sub>Hack4u · dic. 2025<br/><code>6197-6744-1004-3276</code></sub>
+    </td>
+  </tr>
+</table>
+
+### 🐍 Programación
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.credly.com/badges/35718c5c-6e96-441e-8e6c-cff1bcc59ae7"><img src="assets/badges/pcep-30-02.png" width="100" height="100" alt="PCEP – Certified Entry-Level Python Programmer"/></a><br/>
+      <b>PCEP™ – Certified Entry-Level Python Programmer</b><br/>
+      <sub>Python Institute (OpenEDG) · dic. 2026<br/><code>PCEP-30-02</code></sub>
     </td>
   </tr>
 </table>
